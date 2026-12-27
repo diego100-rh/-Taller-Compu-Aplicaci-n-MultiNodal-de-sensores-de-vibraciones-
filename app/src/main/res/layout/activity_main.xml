@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1120"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nodo Móvil: Acelerómetro"
+        android:textColor="#F8FAFC"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="24dp"
+        android:text="Destino: 3.224.253.17:5000 (AWS EC2)"
+        android:textColor="#94A3B8"
+        android:textSize="13sp" />
+
+    <!-- Tarjeta Principal de Estado -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E293B"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvEstado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#334155"
+            android:paddingLeft="18dp"
+            android:paddingTop="8dp"
+            android:paddingRight="18dp"
+            android:paddingBottom="8dp"
+            android:text="DETENIDO"
+            android:textColor="#CBD5E1"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvVibracion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="0.00 m/s²"
+            android:textColor="#F8FAFC"
+            android:textSize="38sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvEjes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="monospace"
+            android:text="ax: 0.00 | ay: 0.00 | az: 0.00"
+            android:textColor="#94A3B8"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Estado de Red y Alerta Correlacionada -->
+    <TextView
+        android:id="@+id/tvLogServidor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:background="#162032"
+        android:padding="14dp"
+        android:text="Estado AWS: Esperando inicio de transmisión..."
+        android:textColor="#38BDF8"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/tvAlertaMultiNodo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="#7F1D1D"
+        android:padding="14dp"
+        android:text="ALERTA: Movimiento simultáneo detectado con RAK11200"
+        android:textColor="#FECACA"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnControl"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="28dp"
+        android:backgroundTint="#10B981"
+        android:text="Iniciar Monitoreo en Vivo"
+        android:textColor="#0B1120"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
+
+    <!--Diseñar la interfaz-->
